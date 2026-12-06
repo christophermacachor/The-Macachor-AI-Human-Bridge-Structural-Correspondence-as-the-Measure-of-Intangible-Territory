@@ -1,0 +1,33 @@
+{
+  "title": "The Macachor AI-Human Bridge: Structural Correspondence Protocol and Case Study 01",
+  "description": "Foundational methodology and first empirical case study for the Macachor AI-Human Bridge. Investigates whether artificial intelligence can independently reconstruct the somatic and emotional architecture of human experience from pure structural data, independent of semantic language. Proves that structure is the expression of territory, and correspondence is the test of reality.",
+  "creators": [
+    {
+      "name": "Macachor, Christopher",
+      "affiliation": "Macachor Scalar Research",
+      "orcid": "0009-0008-0100-2856"
+    }
+  ],
+  "keywords": [
+    "structural correspondence",
+    "AI-human bridge",
+    "emotional geometry",
+    "Macachor framework",
+    "blind structural analysis",
+    "territory and representation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24854889",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    }
+  ],
+  "publication_date": "2026-12-06",
+  "resource_type": {
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "license": "CC-BY-4.0",
+  "doi": ""
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Macachor AI-Human Bridge: Structural Correspondence Protocol and Case Study 01"
+authors:
+  - family-names: "Macachor"
+    given-names: "Christopher"
+    affiliation: "Macachor Scalar Research"
+    orcid: "https://orcid.org/0009-0008-0100-2856"
+version: 1.0.0
+date-released: "2026-12-06"
+license: "CC-BY-4.0"
+abstract: "Foundational methodology and first empirical case study for the Macachor AI-Human Bridge. Investigates whether artificial intelligence can independently reconstruct the somatic and emotional architecture of human experience from pure structural data."
